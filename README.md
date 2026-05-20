@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**cleodecroux/cleodecroux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<img align="center" img width="525" alt="lala" src="https://files.catbox.moe/tvrp1a.webp"/></br>
+<img align="center" img width="525" alt="lala" src="https://files.catbox.moe/bn4cnh.png"/></br>
+  </br>
+<img src="https://komarev.com/ghpvc/?username=cleodecroux-username&color=111111&style=round&label=❛❛+you'll+run+away,+❜❜&abreviated=true"></br>
+</br>
+𓏵　　cléo　　𓏲𝄢　　linnea</br>
+✚𓈒 ᴗ)　　　❛❛ and i'll catch up slowly. ❜❜</br>
+she　doll⠀　　𓉳　　aspd + autism</br>
+  </br>
+<img align="center" img width="525" alt="i love you angel, cyrie" src="https://files.catbox.moe/4h6l81.png"/></br>
+</div>
